@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ivora Dental — 1-Line Partner Clinic Widget Demo</title>
+    <link
+      href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@500&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        margin: 0;
+        padding: 24px;
+        font-family: "Switzer", system-ui, -apple-system, sans-serif;
+        background: #edf1f6;
+        color: #0a1020;
+      }
+      .stage {
+        max-width: 1280px;
+        min-height: calc(100vh - 48px);
+        margin: 0 auto;
+        background: #ffffff;
+        border-radius: 32px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        padding: 32px 44px;
+        box-sizing: border-box;
+      }
+      .mono {
+        font-family: "Geist Mono", monospace;
+        font-size: 12px;
+        color: #566174;
+      }
+      .hero {
+        max-width: 720px;
+        margin: auto;
+        text-align: center;
+      }
+      h1 {
+        font-size: clamp(36px, 6vw, 68px);
+        font-weight: 600;
+        letter-spacing: -0.035em;
+        margin: 12px 0 14px;
+      }
+      p {
+        color: #566174;
+        font-size: 15px;
+        line-height: 1.6;
+      }
+      .code {
+        margin-top: 28px;
+        background: #0a1020;
+        color: #f4f7fb;
+        padding: 16px 24px;
+        border-radius: 999px;
+        font-family: "Geist Mono", monospace;
+        font-size: 12px;
+        overflow-x: auto;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="stage">
+      <div style="display: flex; justify-content: space-between; align-items: center">
+        <strong>Ivora Dental Partner Clinic</strong>
+        <span class="mono" style="color: #2347e8">1-Line Widget Embed</span>
+      </div>
+
+      <div class="hero">
+        <span class="mono">Clinical calm with one bright blue</span>
+        <h1>Brilliant smiles, gently made.</h1>
+        <p>
+          Click the Brilliant Blue <strong>&ldquo;Try Smile Simulator&rdquo;</strong> pill
+          in the bottom-right corner to launch the embedded AI dental studio:
+        </p>
+        <div class="code">
+          &lt;script src="/widget.js" data-clinic="bright-smile-dental" data-color="#2347E8"&gt;&lt;/script&gt;
+        </div>
+      </div>
+
+      <div class="mono">Ivora Dental · Embedded SaaS Preview</div>
+    </div>
+
+    <script
+      src="/widget.js"
+      data-clinic="bright-smile-dental"
+      data-color="#2347E8"
+    ></script>
+  </body>
+</html>

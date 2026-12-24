@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# AI Service Runtime & Outputs
+ai-service/uploads/
+ai-service/tests/debug_masks/*.png
+ai-service/tests/debug_masks/*.jpg
+ai-service/evaluation/outputs/
+defense-assets/
+*.onnx
+models/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+build/
+web-app/public/uploads/
+
+# Prisma local SQLite dev DB
+web-app/prisma/*.db
+web-app/prisma/*.db-journal
+
+# Environment & OS
+.env
+.env.local
+.env.*.local
+.DS_Store
+Thumbs.db

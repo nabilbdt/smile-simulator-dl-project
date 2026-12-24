@@ -1,0 +1,53 @@
+// Production PostgreSQL Schema for Multi-Tenant AI Dental Smile Simulator SaaS
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Clinic {
+  id             String       @id @default(cuid())
+  slug           String       @unique
+  name           String
+  tagline        String       @default("Instant AI Cosmetic Smile Preview")
+  primaryColor   String       @default("#0284c7")
+  whatsappNumber String
+  city           String       @default("Casablanca")
+  createdAt      DateTime     @default(now())
+  simulations    Simulation[]
+  leads          Lead[]
+}
+
+model Simulation {
+  id             String   @id @default(cuid())
+  clinicId       String
+  clinic         Clinic   @relation(fields: [clinicId], references: [id], onDelete: Cascade)
+  treatment      String   // "whitening" | "aligners" | "veneers"
+  backendUsed    String
+  beforeImageUrl String
+  afterImageUrl  String
+  maskDebugUrl   String?
+  latencyMs      Float
+  expiresAt      DateTime
+  createdAt      DateTime @default(now())
+  leads          Lead[]
+}
+
+model Lead {
+  id                  String      @id @default(cuid())
+  clinicId            String
+  clinic              Clinic      @relation(fields: [clinicId], references: [id], onDelete: Cascade)
+  simulationId        String?
+  simulation          Simulation? @relation(fields: [simulationId], references: [id], onDelete: SetNull)
+  patientName         String
+  patientPhone        String
+  interestedTreatment String
+  beforeImageUrl      String?
+  afterImageUrl       String?
+  consentGiven        Boolean     @default(true)
+  status              String      @default("NEW") // "NEW" | "CONTACTED" | "BOOKED"
+  createdAt           DateTime    @default(now())
+}

@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+:root {
+  --navy-night: #0a1020;
+  --brilliant-blue: #2347e8;
+  --slate-copy: #566174;
+  --ice-bg: #edf1f6;
+  --frost: #f4f7fb;
+  --card-white: #ffffff;
+}
+
+body {
+  background-color: var(--ice-bg);
+  color: var(--navy-night);
+  font-family: "Switzer", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-mono-fact {
+  font-family: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-weight: 500;
+}
+
+@keyframes floatSlow {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+.animate-tooth-float {
+  animation: floatSlow 5.8s ease-in-out infinite;
+}

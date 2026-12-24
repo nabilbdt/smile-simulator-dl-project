@@ -1,0 +1,282 @@
+{
+  "clinics": [
+    {
+      "id": "cln_bright_smile",
+      "slug": "bright-smile-dental",
+      "name": "Ivora Dental Studio",
+      "tagline": "Implant & AI Cosmetic Smile Simulation Studio",
+      "primaryColor": "#2347E8",
+      "whatsappNumber": "212600000000",
+      "city": "Casablanca",
+      "createdAt": "2026-12-22T15:33:16.202Z"
+    },
+    {
+      "id": "cln_casa_esthetics",
+      "slug": "casa-dental-esthetics",
+      "name": "Ivora Esthetics Rabat",
+      "tagline": "Digital Porcelain Veneers, Aligners & Enamel Studio",
+      "primaryColor": "#2347E8",
+      "whatsappNumber": "212611223344",
+      "city": "Rabat",
+      "createdAt": "2026-12-22T15:33:16.202Z"
+    }
+  ],
+  "simulations": [
+    {
+      "id": "8af90cf2374e",
+      "clinicId": "cln_bright_smile",
+      "clinicSlug": "bright-smile-dental",
+      "treatment": "aligners",
+      "backendUsed": "intrinsic_3d_dental_engine_fallback",
+      "beforeImageUrl": "http://127.0.0.1:8000/uploads/8af90cf2374e_before.jpg",
+      "afterImageUrl": "http://127.0.0.1:8000/uploads/8af90cf2374e_after_aligners.jpg",
+      "maskDebugUrl": null,
+      "latencyMs": 607.43,
+      "createdAt": "2026-12-24T09:28:03.843Z"
+    },
+    {
+      "id": "f16b2b6deec1",
+      "clinicId": "cln_bright_smile",
+      "clinicSlug": "bright-smile-dental",
+      "treatment": "whitening",
+      "backendUsed": "intrinsic_3d_dental_engine_fallback",
+      "beforeImageUrl": "http://127.0.0.1:8000/uploads/f16b2b6deec1_before.jpg",
+      "afterImageUrl": "http://127.0.0.1:8000/uploads/f16b2b6deec1_after_whitening.jpg",
+      "maskDebugUrl": null,
+      "latencyMs": 6732.27,
+      "createdAt": "2026-12-24T09:27:19.693Z"
+    },
+    {
+      "id": "6351a86f3784",
+      "clinicId": "cln_bright_smile",
+      "clinicSlug": "bright-smile-dental",
+      "treatment": "whitening",
+      "backendUsed": "intrinsic_3d_dental_engine_fallback",
+      "beforeImageUrl": "http://127.0.0.1:8000/uploads/6351a86f3784_before.jpg",
+      "afterImageUrl": "http://127.0.0.1:8000/uploads/6351a86f3784_after_whitening.jpg",
+      "maskDebugUrl": null,
+      "latencyMs": 3964.5,
+      "createdAt": "2026-12-23T17:31:57.576Z"
+    },
+    {
+      "id": "80f0d55360e8",
+      "clinicId": "cln_bright_smile",
+      "clinicSlug": "bright-smile-dental",
+      "treatment": "whitening",
+      "backendUsed": "intrinsic_3d_dental_engine_fallback",
+      "beforeImageUrl": "http://127.0.0.1:8000/uploads/80f0d55360e8_before.jpg",
+      "afterImageUrl": "http://127.0.0.1:8000/uploads/80f0d55360e8_after_whitening.jpg",
+      "maskDebugUrl": null,
+      "latencyMs": 5048.44,
+      "createdAt": "2026-12-23T14:06:31.997Z"
+    },
+    {
+      "id": "b381052842fe",
+      "clinicId": "cln_bright_smile",
+      "clinicSlug": "bright-smile-dental",
+      "treatment": "whitening",
+      "backendUsed": "intrinsic_3d_dental_engine_fallback",
+      "beforeImageUrl": "http://127.0.0.1:8000/uploads/b381052842fe_before.jpg",
+      "afterImageUrl": "http://127.0.0.1:8000/uploads/b381052842fe_after_whitening.jpg",
+      "maskDebugUrl": null,
+      "latencyMs": 435.53,
+      "createdAt": "2026-12-22T22:49:48.054Z"
+    },
+    {
+      "id": "893afe3ce92a",
+      "clinicId": "cln_bright_smile",
+      "clinicSlug": "bright-smile-dental",
+      "treatment": "veneers",
+      "backendUsed": "intrinsic_3d_dental_engine_fallback",
+      "beforeImageUrl": "http://127.0.0.1:8000/uploads/893afe3ce92a_before.jpg",
+      "afterImageUrl": "http://127.0.0.1:8000/uploads/893afe3ce92a_after_veneers.jpg",
+      "maskDebugUrl": null,
+      "latencyMs": 363.11,
+      "createdAt": "2026-12-22T18:44:13.882Z"
+    },
+    {
+      "id": "9551214e9cb9",
+      "clinicId": "cln_bright_smile",
+      "clinicSlug": "bright-smile-dental",
+      "treatment": "aligners",
+      "backendUsed": "intrinsic_3d_dental_engine_fallback",
+      "beforeImageUrl": "http://127.0.0.1:8000/uploads/9551214e9cb9_before.jpg",
+      "afterImageUrl": "http://127.0.0.1:8000/uploads/9551214e9cb9_after_aligners.jpg",
+      "maskDebugUrl": null,
+      "latencyMs": 352.43,
+      "createdAt": "2026-12-22T18:44:00.675Z"
+    },
+    {
+      "id": "022b10d40429",
+      "clinicId": "cln_bright_smile",
+      "clinicSlug": "bright-smile-dental",
+      "treatment": "whitening",
+      "backendUsed": "intrinsic_3d_dental_engine_fallback",
+      "beforeImageUrl": "http://127.0.0.1:8000/uploads/022b10d40429_before.jpg",
+      "afterImageUrl": "http://127.0.0.1:8000/uploads/022b10d40429_after_whitening.jpg",
+      "maskDebugUrl": null,
+      "latencyMs": 293.23,
+      "createdAt": "2026-12-22T18:43:58.890Z"
+    },
+    {
+      "id": "1f113a43fe21",
+      "clinicId": "cln_bright_smile",
+      "clinicSlug": "bright-smile-dental",
+      "treatment": "whitening",
+      "backendUsed": "intrinsic_3d_dental_engine_fallback",
+      "beforeImageUrl": "http://127.0.0.1:8000/uploads/1f113a43fe21_before.jpg",
+      "afterImageUrl": "http://127.0.0.1:8000/uploads/1f113a43fe21_after_whitening.jpg",
+      "maskDebugUrl": null,
+      "latencyMs": 367.86,
+      "createdAt": "2026-12-22T18:42:42.631Z"
+    },
+    {
+      "id": "86590fed0c0c",
+      "clinicId": "cln_bright_smile",
+      "clinicSlug": "bright-smile-dental",
+      "treatment": "veneers",
+      "backendUsed": "intrinsic_3d_dental_engine_fallback",
+      "beforeImageUrl": "http://127.0.0.1:8000/uploads/86590fed0c0c_before.jpg",
+      "afterImageUrl": "http://127.0.0.1:8000/uploads/86590fed0c0c_after_veneers.jpg",
+      "maskDebugUrl": null,
+      "latencyMs": 674.18,
+      "createdAt": "2026-12-22T18:40:03.280Z"
+    },
+    {
+      "id": "13e0f1384a67",
+      "clinicId": "cln_bright_smile",
+      "clinicSlug": "bright-smile-dental",
+      "treatment": "aligners",
+      "backendUsed": "intrinsic_3d_dental_engine_fallback",
+      "beforeImageUrl": "http://127.0.0.1:8000/uploads/13e0f1384a67_before.jpg",
+      "afterImageUrl": "http://127.0.0.1:8000/uploads/13e0f1384a67_after_aligners.jpg",
+      "maskDebugUrl": null,
+      "latencyMs": 587.15,
+      "createdAt": "2026-12-22T18:39:51.631Z"
+    },
+    {
+      "id": "64a3acf2de44",
+      "clinicId": "cln_bright_smile",
+      "clinicSlug": "bright-smile-dental",
+      "treatment": "whitening",
+      "backendUsed": "intrinsic_3d_dental_engine_fallback",
+      "beforeImageUrl": "http://127.0.0.1:8000/uploads/64a3acf2de44_before.jpg",
+      "afterImageUrl": "http://127.0.0.1:8000/uploads/64a3acf2de44_after_whitening.jpg",
+      "maskDebugUrl": null,
+      "latencyMs": 4483.1,
+      "createdAt": "2026-12-22T18:39:39.550Z"
+    },
+    {
+      "id": "76a912e5d485",
+      "clinicId": "cln_bright_smile",
+      "clinicSlug": "bright-smile-dental",
+      "treatment": "veneers",
+      "backendUsed": "intrinsic_3d_dental_engine_fallback",
+      "beforeImageUrl": "http://127.0.0.1:8000/uploads/76a912e5d485_before.jpg",
+      "afterImageUrl": "http://127.0.0.1:8000/uploads/76a912e5d485_after_veneers.jpg",
+      "maskDebugUrl": "http://127.0.0.1:8000/uploads/76a912e5d485_mask_debug.jpg",
+      "latencyMs": 686.69,
+      "createdAt": "2026-12-22T18:22:32.222Z"
+    },
+    {
+      "id": "f7fbac938f10",
+      "clinicId": "cln_bright_smile",
+      "clinicSlug": "bright-smile-dental",
+      "treatment": "aligners",
+      "backendUsed": "intrinsic_3d_dental_engine_fallback",
+      "beforeImageUrl": "http://127.0.0.1:8000/uploads/f7fbac938f10_before.jpg",
+      "afterImageUrl": "http://127.0.0.1:8000/uploads/f7fbac938f10_after_aligners.jpg",
+      "maskDebugUrl": "http://127.0.0.1:8000/uploads/f7fbac938f10_mask_debug.jpg",
+      "latencyMs": 689.81,
+      "createdAt": "2026-12-22T18:22:24.880Z"
+    },
+    {
+      "id": "a96a880f962c",
+      "clinicId": "cln_bright_smile",
+      "clinicSlug": "bright-smile-dental",
+      "treatment": "whitening",
+      "backendUsed": "intrinsic_3d_dental_engine_fallback",
+      "beforeImageUrl": "http://127.0.0.1:8000/uploads/a96a880f962c_before.jpg",
+      "afterImageUrl": "http://127.0.0.1:8000/uploads/a96a880f962c_after_whitening.jpg",
+      "maskDebugUrl": "http://127.0.0.1:8000/uploads/a96a880f962c_mask_debug.jpg",
+      "latencyMs": 30553.04,
+      "createdAt": "2026-12-22T18:19:54.661Z"
+    },
+    {
+      "id": "11073b9fc460",
+      "clinicId": "cln_bright_smile",
+      "clinicSlug": "bright-smile-dental",
+      "treatment": "whitening",
+      "backendUsed": "intrinsic_3d_dental_engine_fallback",
+      "beforeImageUrl": "http://127.0.0.1:8000/uploads/11073b9fc460_before.jpg",
+      "afterImageUrl": "http://127.0.0.1:8000/uploads/11073b9fc460_after_whitening.jpg",
+      "maskDebugUrl": "http://127.0.0.1:8000/uploads/11073b9fc460_mask_debug.jpg",
+      "latencyMs": 5604.38,
+      "createdAt": "2026-12-22T17:02:36.722Z"
+    },
+    {
+      "id": "2ec4b33c7bb2",
+      "clinicId": "cln_bright_smile",
+      "clinicSlug": "bright-smile-dental",
+      "treatment": "veneers",
+      "backendUsed": "intrinsic_3d_dental_engine_fallback",
+      "beforeImageUrl": "http://127.0.0.1:8000/uploads/2ec4b33c7bb2_before.jpg",
+      "afterImageUrl": "http://127.0.0.1:8000/uploads/2ec4b33c7bb2_after_veneers.jpg",
+      "maskDebugUrl": "http://127.0.0.1:8000/uploads/2ec4b33c7bb2_mask_debug.jpg",
+      "latencyMs": 712.41,
+      "createdAt": "2026-12-22T16:02:07.168Z"
+    },
+    {
+      "id": "189886658aa3",
+      "clinicId": "cln_bright_smile",
+      "clinicSlug": "bright-smile-dental",
+      "treatment": "aligners",
+      "backendUsed": "intrinsic_3d_dental_engine_fallback",
+      "beforeImageUrl": "http://127.0.0.1:8000/uploads/189886658aa3_before.jpg",
+      "afterImageUrl": "http://127.0.0.1:8000/uploads/189886658aa3_after_aligners.jpg",
+      "maskDebugUrl": "http://127.0.0.1:8000/uploads/189886658aa3_mask_debug.jpg",
+      "latencyMs": 669.57,
+      "createdAt": "2026-12-22T16:01:50.592Z"
+    },
+    {
+      "id": "0d5e50f19c0e",
+      "clinicId": "cln_bright_smile",
+      "clinicSlug": "bright-smile-dental",
+      "treatment": "whitening",
+      "backendUsed": "intrinsic_3d_dental_engine_fallback",
+      "beforeImageUrl": "http://127.0.0.1:8000/uploads/0d5e50f19c0e_before.jpg",
+      "afterImageUrl": "http://127.0.0.1:8000/uploads/0d5e50f19c0e_after_whitening.jpg",
+      "maskDebugUrl": "http://127.0.0.1:8000/uploads/0d5e50f19c0e_mask_debug.jpg",
+      "latencyMs": 927.22,
+      "createdAt": "2026-12-22T16:01:38.950Z"
+    },
+    {
+      "id": "4ce74a79bf00",
+      "clinicId": "cln_bright_smile",
+      "clinicSlug": "bright-smile-dental",
+      "treatment": "whitening",
+      "backendUsed": "intrinsic_3d_dental_engine_fallback",
+      "beforeImageUrl": "http://127.0.0.1:8000/uploads/4ce74a79bf00_before.jpg",
+      "afterImageUrl": "http://127.0.0.1:8000/uploads/4ce74a79bf00_after_whitening.jpg",
+      "maskDebugUrl": "http://127.0.0.1:8000/uploads/4ce74a79bf00_mask_debug.jpg",
+      "latencyMs": 4110.93,
+      "createdAt": "2026-12-22T15:34:20.451Z"
+    }
+  ],
+  "leads": [
+    {
+      "clinicId": "cln_bright_smile",
+      "clinicSlug": "bright-smile-dental",
+      "simulationId": "11073b9fc460",
+      "patientName": "test",
+      "patientPhone": "+212694879080",
+      "interestedTreatment": "whitening",
+      "beforeImageUrl": "http://127.0.0.1:8000/uploads/11073b9fc460_before.jpg",
+      "afterImageUrl": "http://127.0.0.1:8000/uploads/11073b9fc460_after_whitening.jpg",
+      "consentGiven": true,
+      "id": "lead_67602dd0d3",
+      "status": "NEW",
+      "createdAt": "2026-12-22T17:03:06.882Z"
+    }
+  ]
+}
